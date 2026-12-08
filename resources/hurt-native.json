@@ -1,0 +1,46 @@
+{
+  "version": "0.15.0",
+  "animation": "hurt",
+  "bone": "head_twist",
+  "method": "live original head_twist full 2D affine transform and original hood attachment back/front keys",
+  "pivot": [
+    155.5,
+    130
+  ],
+  "crown": [
+    155.5,
+    130,
+    158,
+    145
+  ],
+  "neck_cut": [
+    220,
+    240
+  ],
+  "back_keys": [
+    [
+      0.21666668355464935,
+      true
+    ],
+    [
+      0.30000001192092896,
+      false
+    ],
+    [
+      0.40000003576278687,
+      true
+    ],
+    [
+      0.4833333492279053,
+      false
+    ],
+    [
+      0.5833333730697632,
+      true
+    ],
+    [
+      0.6666666865348816,
+      false
+    ]
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "fool_yellow_archer",
+  "name": "愚者 · 奶蛙",
+  "author": "86188",
+  "description": "奶蛙愚者外观，包含选人、战斗、商店、休息处和头像。支持皮肤切换器。",
+  "version": "0.29.0",
+  "has_dll": true,
+  "has_pck": true,
+  "affects_gameplay": false,
+  "min_game_version": "0.113.0"
+}

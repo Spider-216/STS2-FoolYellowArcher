@@ -1,0 +1,62 @@
+<Project Sdk="Godot.NET.Sdk/4.5.1">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>13.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <AssemblyName>fool_yellow_archer</AssemblyName>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="$(NaifrogAssetRoot)/top-panel-avatar-v1/naifrog-avatar.png">
+      <LogicalName>fool_yellow_archer.avatar-v1.png</LogicalName>
+    </EmbeddedResource>
+    <Reference Include="sts2">
+      <HintPath>$(GameDataDir)/sts2.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(GameDataDir)/0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <EmbeddedResource Include="$(NaifrogAssetRoot)/naifrog-v1/heads.png">
+      <LogicalName>fool_yellow_archer.parts-v1.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="resources/head-binding.json">
+      <LogicalName>fool_yellow_archer.head-binding.json</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="resources/surface.glsl">
+      <LogicalName>fool_yellow_archer.surface.glsl</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="resources/neck.glsl">
+      <LogicalName>fool_yellow_archer.neck.glsl</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="resources/opening.glsl">
+      <LogicalName>fool_yellow_archer.opening.glsl</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="resources/hand-color.json">
+      <LogicalName>fool_yellow_archer.hand-color.json</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="resources/hurt-native.json">
+      <LogicalName>fool_yellow_archer.hurt-roll.json</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="resources/native.glsl">
+      <LogicalName>fool_yellow_archer.hurt.glsl</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="resources/expressions.json">
+      <LogicalName>fool_yellow_archer.expressions.json</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="resources/expression.glsl">
+      <LogicalName>fool_yellow_archer.expression.glsl</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="$(NaifrogAssetRoot)/rest-motion-v0.20.0/rest-character.png">
+      <LogicalName>fool_yellow_archer.rest-character.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="resources/rest-motion.gdshader">
+      <LogicalName>fool_yellow_archer.rest-motion.gdshader</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="resources/selection-join.json">
+      <LogicalName>fool_yellow_archer.selection-join.json</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>

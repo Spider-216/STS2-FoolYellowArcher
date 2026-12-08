@@ -1,0 +1,13 @@
+{
+  "version": "0.9.0",
+  "rgb_multiplier": [
+    0.52,
+    0.46,
+    0.4
+  ],
+  "combat_slots": [
+    "l_hand_a",
+    "r_hand"
+  ],
+  "method": "multiply original hand RGB only; alpha, texture, mesh, UV and animation unchanged"
+}

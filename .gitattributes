@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.cs -text
+/resources/** -text
+/fool_yellow_archer.json -text

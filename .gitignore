@@ -1,0 +1,9 @@
+/.godot/
+/artifacts/
+/bin/
+/obj/
+/assets/
+__pycache__/
+*.dll
+*.pck
+*.zip
